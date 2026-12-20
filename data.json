@@ -1,5 +1,5 @@
 {
-  "updated": 1797797466,
+  "updated": 1797810117,
   "regular": [
     {
       "name": "Rocket",
@@ -44,20 +44,24 @@
       "price": 30000
     },
     {
-      "name": "Spring",
-      "price": 60000
+      "name": "Spike",
+      "price": 180000
     },
     {
-      "name": "Bomb",
-      "price": 80000
+      "name": "Ice",
+      "price": 350000
     },
     {
-      "name": "Eagle",
-      "price": 550000
+      "name": "Dark",
+      "price": 500000
     },
     {
-      "name": "Phoenix",
-      "price": 1800000
+      "name": "Diamond",
+      "price": 600000
+    },
+    {
+      "name": "Blizzard",
+      "price": 2400000
     }
   ]
 }
