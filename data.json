@@ -1,5 +1,5 @@
 {
-  "updated": 1798309739,
+  "updated": 1798323654,
   "regular": [
     {
       "name": "Rocket",
@@ -14,8 +14,8 @@
       "price": 250000
     },
     {
-      "name": "Diamond",
-      "price": 600000
+      "name": "Portal",
+      "price": 1900000
     }
   ],
   "mirage": [
@@ -28,36 +28,32 @@
       "price": 7500
     },
     {
-      "name": "Blade",
-      "price": 30000
-    },
-    {
       "name": "Spring",
       "price": 60000
     },
     {
-      "name": "Smoke",
-      "price": 100000
+      "name": "Flame",
+      "price": 250000
     },
     {
-      "name": "Spike",
-      "price": 180000
+      "name": "Sand",
+      "price": 420000
     },
     {
-      "name": "Diamond",
-      "price": 600000
+      "name": "Eagle",
+      "price": 550000
     },
     {
-      "name": "Creation",
-      "price": 1400000
+      "name": "Light",
+      "price": 650000
     },
     {
-      "name": "Portal",
-      "price": 1900000
+      "name": "Magma",
+      "price": 960000
     },
     {
-      "name": "T-Rex",
-      "price": 2700000
+      "name": "Love",
+      "price": 1300000
     }
   ]
 }
